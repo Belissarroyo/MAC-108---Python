@@ -1,4 +1,4 @@
-# MAC-108---Python
+##MAC-108---Python
 #Created new folder 
 #git init
 #git add .
@@ -6,4 +6,5 @@
 #git remote add origin *Paste URL*
 ##git remote -v      to check fetch and push link
 #git push
-m
+
+#Git clone (Add URL) for other users repository
