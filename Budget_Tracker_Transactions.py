@@ -2,7 +2,7 @@
 # Dictionaries will be used for the categories - Tuples (Ex: Rent, Restaurant Food, Car, Car Ins, Gas, Phone Bill, Electric-Utility, Gas-Utility, Groceries, Subcriptions, Savings, etc.) 
 
 class Transaction:
-    def __init__(self, name: str, amount: float, category: str, type: [income or expense], date: str) -> None:
+    def __init__(self, name: str, amount: float, category: str, type: (income or expense), date: str) -> None:
         self.name = name
         self.amount = amount
         self.category = category
